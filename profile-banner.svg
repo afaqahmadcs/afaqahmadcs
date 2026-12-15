@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Afaq Ahmad — AI and Full Stack Developer</title>
+  <desc id="desc">Afaq Ahmad, AI and Full Stack Developer, Computer Science Student.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220">
+        <animate attributeName="stop-color" values="#0B1220;#142B50;#0B1220" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB;#0891B2;#2563EB" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="8" fill="url(#bg)"/>
+  <path d="M0 205 C260 160 420 285 700 205 S1030 145 1200 195 V260 H0Z" fill="#07101F" opacity=".35"/>
+  <path d="M0 0 H1200 V260 H0Z" fill="url(#shine)"/>
+  <circle cx="1060" cy="38" r="150" fill="#93C5FD" opacity=".06"/>
+  <circle cx="1120" cy="235" r="190" fill="#67E8F9" opacity=".05"/>
+  <text x="600" y="112" text-anchor="middle" fill="#F7F5EF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="2">AFAQ AHMAD</text>
+  <text x="600" y="158" text-anchor="middle" fill="#E0F2FE" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" letter-spacing="1">AI &amp; FULL STACK DEVELOPER</text>
+  <text x="600" y="194" text-anchor="middle" fill="#DBEAFE" font-family="Arial, Helvetica, sans-serif" font-size="18">Computer Science Student  ·  Web Solutions Builder</text>
+  <rect x="510" y="218" width="180" height="3" rx="2" fill="#67E8F9" opacity=".85"/>
+</svg>

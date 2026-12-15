@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1220,1D4ED8&height=190&section=header&text=AFAQ%20AHMAD&fontSize=50&fontColor=F7F5EF&fontAlignY=38&desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&descAlignY=60&descSize=15" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:142B50,100:2563EB&height=220&section=header&text=AFAQ%20AHMAD&fontSize=54&fontColor=F7F5EF&fontAlignY=38&desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
 
 <a href="https://www.linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/afaqahmadcs"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+modern+web+experiences;Learning+React+and+growing+as+a+developer;Turning+ideas+into+practical+digital+solutions" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+modern+web+experiences;Currently+learning+React;Turning+ideas+into+practical+digital+solutions" alt="Animated introduction"/>
 
 </div>
 ---

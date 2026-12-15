@@ -6,9 +6,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1220,1D4ED8&height=190&section=header&text=AFAQ%20AHMAD&fontSize=50&fontColor=F7F5EF&fontAlignY=38&desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&descAlignY=60&descSize=15" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
 
-<a href="https://afaqahmadcs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/afaqahmadcs"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/afaqahmadcs"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.youtube.com/@afaqahmadcs"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.tiktok.com/@afaqahmadcs"><img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+<a href="https://x.com/afaqahmadcs"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://github.com/afaqahmadcs"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://afaqahmadcs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
 <br/>
 

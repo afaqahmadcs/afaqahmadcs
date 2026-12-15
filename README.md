@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B1220,100:2563EB&amp;height=190&amp;section=header&amp;text=AFAQ%20AHMAD&amp;fontSize=54&amp;fontColor=F7F5EF&amp;fontAlignY=42&amp;desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&amp;descAlignY=68&amp;descSize=17&amp;animation=fadeIn" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
+<img src="https://raw.githubusercontent.com/afaqahmadcs/afaqahmadcs/main/profile-banner.svg" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
 
 <a href="https://www.linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/afaqahmadcs"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>

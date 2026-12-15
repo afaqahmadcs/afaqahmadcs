@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:142B50,100:2563EB&height=220&section=header&text=AFAQ%20AHMAD&fontSize=54&fontColor=F7F5EF&fontAlignY=38&desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:2563EB&height=190&section=header&text=AFAQ%20AHMAD&fontSize=54&fontColor=F7F5EF&fontAlignY=42&desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&descAlignY=68&descSize=17&animation=fadeIn" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
 
 <a href="https://www.linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/afaqahmadcs"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
@@ -162,11 +162,7 @@ I'm open to connecting with developers, businesses, clients and people who enjoy
 
 <div align="center">
 
-<a href="https://github.com/afaqahmadcs"><img src="https://img.shields.io/badge/GitHub-afaqahmadcs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/afaqahmadcs"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://youtube.com/@afaqahmadcs"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://x.com/afaqahmadcs"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+
 
 <br/><br/>
 

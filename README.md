@@ -4,19 +4,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:2563EB&height=190&section=header&text=AFAQ%20AHMAD&fontSize=54&fontColor=F7F5EF&fontAlignY=42&desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&descAlignY=68&descSize=17&animation=fadeIn" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B1220,100:2563EB&amp;height=190&amp;section=header&amp;text=AFAQ%20AHMAD&amp;fontSize=54&amp;fontColor=F7F5EF&amp;fontAlignY=42&amp;desc=AI%20%26%20FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&amp;descAlignY=68&amp;descSize=17&amp;animation=fadeIn" width="100%" alt="Afaq Ahmad — AI and Full Stack Developer"/>
 
-<a href="https://www.linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/afaqahmadcs"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.youtube.com/@afaqahmadcs"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://www.tiktok.com/@afaqahmadcs"><img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
-<a href="https://x.com/afaqahmadcs"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://github.com/afaqahmadcs"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://afaqahmadcs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/afaqahmadcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/afaqahmadcs"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
+<a href="https://www.youtube.com/@afaqahmadcs"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"/></a>
+<a href="https://www.tiktok.com/@afaqahmadcs"><img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok"/></a>
+<a href="https://x.com/afaqahmadcs"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"/></a>
+<a href="https://github.com/afaqahmadcs"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
+<a href="https://afaqahmadcs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+modern+web+experiences;Currently+learning+React;Turning+ideas+into+practical+digital+solutions" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=850&amp;lines=Building+modern+web+experiences;Currently+learning+React;Turning+ideas+into+practical+digital+solutions" alt="Animated introduction"/>
 
 </div>
 ---
@@ -40,25 +40,25 @@ I'm interested in building modern websites, useful digital experiences and pract
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React and Bootstrap"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React and Bootstrap"/>
 
 <sub>HTML, CSS, JavaScript and TypeScript — learned · React — currently learning</sub>
 
 ### Animation & UI
 
-<img src="https://skillicons.dev/icons?i=gsap,figma&theme=dark" alt="GSAP and Figma"/>
+<img src="https://skillicons.dev/icons?i=gsap,figma&amp;theme=dark" alt="GSAP and Figma"/>
 
 <sub>GSAP — currently learning · Figma — UI design and implementation exposure</sub>
 
 ### Backend, Database & Cloud — Explored
 
-<img src="https://skillicons.dev/icons?i=firebase,supabase,cloudflare&theme=dark" alt="Firebase, Supabase and Cloudflare"/>
+<img src="https://skillicons.dev/icons?i=firebase,supabase,cloudflare&amp;theme=dark" alt="Firebase, Supabase and Cloudflare"/>
 
 <sub>Exploring backend and cloud tools through projects and learning.</sub>
 
 ### Tools & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify&theme=dark" alt="Git, GitHub, VS Code, Vercel and Netlify"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify&amp;theme=dark" alt="Git, GitHub, VS Code, Vercel and Netlify"/>
 
 </div>
 ---
@@ -73,14 +73,14 @@ A selection of projects from my learning and development journey.
       <h3><a href="https://github.com/afaqahmadcs/AFAQ-Portfolio-Website">01. AFAQ — Developer Portfolio</a></h3>
       My personal portfolio presenting my background, services, selected work and development journey.
       <br/><br/>
-      <a href="https://afaqahmadcs.vercel.app"><img src="https://img.shields.io/badge/LIVE%20WEBSITE-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live portfolio"/></a>
-      <a href="https://github.com/afaqahmadcs/AFAQ-Portfolio-Website"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source"/></a>
+      <a href="https://afaqahmadcs.vercel.app"><img src="https://img.shields.io/badge/LIVE%20WEBSITE-Visit-2563EB?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live portfolio"/></a>
+      <a href="https://github.com/afaqahmadcs/AFAQ-Portfolio-Website"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio source"/></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/afaqahmadcs/E-Commerce">02. AFAQ SUPPLY</a></h3>
       A fashion and streetwear e-commerce project focused on product presentation and online shopping experiences.
       <br/><br/>
-      <a href="https://github.com/afaqahmadcs/E-Commerce"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="AFAQ SUPPLY source"/></a>
+      <a href="https://github.com/afaqahmadcs/E-Commerce"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AFAQ SUPPLY source"/></a>
     </td>
   </tr>
   <tr>
@@ -88,13 +88,13 @@ A selection of projects from my learning and development journey.
       <h3><a href="https://github.com/afaqahmadcs/GemStone-Project">03. Blue Sapphire Gem Stones</a></h3>
       A client website created to showcase gemstone products and help customers connect with the business.
       <br/><br/>
-      <a href="https://github.com/afaqahmadcs/GemStone-Project"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="Gemstone project source"/></a>
+      <a href="https://github.com/afaqahmadcs/GemStone-Project"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Gemstone project source"/></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/afaqahmadcs/studyflow">04. StudyFlow</a></h3>
       A student-focused application project exploring academic organization and dashboard experiences.
       <br/><br/>
-      <a href="https://github.com/afaqahmadcs/studyflow"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="StudyFlow source"/></a>
+      <a href="https://github.com/afaqahmadcs/studyflow"><img src="https://img.shields.io/badge/SOURCE%20CODE-View-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="StudyFlow source"/></a>
     </td>
   </tr>
 </table>
@@ -146,8 +146,8 @@ Iqra Huffaz Secondary Education, Peshawar — Completed, 2024.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=afaqahmadcs&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=E5E7EB&icon_color=38BDF8&rank_icon=github" alt="GitHub profile statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afaqahmadcs&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=E5E7EB" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=afaqahmadcs&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=60A5FA&amp;text_color=E5E7EB&amp;icon_color=38BDF8&amp;rank_icon=github" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afaqahmadcs&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=60A5FA&amp;text_color=E5E7EB" alt="Most used languages"/>
 
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=afaqahmadcs&amp;theme=dark&amp;hide_border=true&amp;background=0B1220&amp;stroke=1F2937&amp;ring=3B82F6&amp;fire=38BDF8&amp;currStreakNum=F7F5EF&amp;sideNums=F7F5EF&amp;currStreakLabel=60A5FA&amp;sideLabels=E5E7EB&amp;dates=94A3B8" alt="GitHub contribution streak"/>
 
@@ -170,7 +170,7 @@ I'm open to connecting with developers, businesses, clients and people who enjoy
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:142B50,100:0B1220&height=110&section=footer" width="100%" alt="Decorative blue footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563EB,50:142B50,100:0B1220&amp;height=110&amp;section=footer" width="100%" alt="Decorative blue footer"/>
 
 ### BUILDING TODAY. IMPROVING TOMORROW.
 

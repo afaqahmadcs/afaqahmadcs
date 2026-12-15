@@ -149,7 +149,7 @@ Iqra Huffaz Secondary Education, Peshawar — Completed, 2024.
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=afaqahmadcs&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=E5E7EB&icon_color=38BDF8&rank_icon=github" alt="GitHub profile statistics"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afaqahmadcs&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=E5E7EB" alt="Most used languages"/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=afaqahmadcs&hide_border=true&background=0B1220&ring=3B82F6&fire=38BDF8&currStreakLabel=60A5FA&sideLabels=E5E7EB&dates=94A3B8" alt="GitHub contribution streak"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=afaqahmadcs&amp;theme=dark&amp;hide_border=true&amp;background=0B1220&amp;stroke=1F2937&amp;ring=3B82F6&amp;fire=38BDF8&amp;currStreakNum=F7F5EF&amp;sideNums=F7F5EF&amp;currStreakLabel=60A5FA&amp;sideLabels=E5E7EB&amp;dates=94A3B8" alt="GitHub contribution streak"/>
 
 
 </div>
